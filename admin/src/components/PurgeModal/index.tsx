@@ -35,7 +35,7 @@ function PurgeModal({
     }
     const fetchCacheableRoutes = async () => {
       try {
-        const { data } = await get('/strapi-cache/cacheable-routes');
+        const { data } = await get<string[]>('/strapi-cache/cacheable-routes');
         return data;
       } catch (error) {
         console.error('Error fetching cacheable routes:', error);
