@@ -16,10 +16,10 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.15.1",
-    "@strapi/plugin-graphql": "^5.13.1",
-    "@strapi/plugin-users-permissions": "5.15.1",
-    "@strapi/strapi": "5.15.1",
+    "@strapi/plugin-cloud": "5.67.0",
+    "@strapi/plugin-graphql": "5.67.0",
+    "@strapi/plugin-users-permissions": "5.67.0",
+    "@strapi/strapi": "5.67.0",
     "better-sqlite3": "11.3.0",
     "fs-extra": "^10.0.0",
     "mime-types": "^2.1.27",
@@ -30,6 +30,7 @@
     "styled-components": "^6.0.0"
   },
   "devDependencies": {
+    "@strapi/sdk-plugin": "^5.3.2",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
@@ -42,5 +43,14 @@
   "strapi": {
     "uuid": "6194d74e-e86a-49ae-af7d-cdc7bf05928d",
     "installId": "1598f75e46c747eb851f4f45432257c179a731488867977d8c23160121c5cc58"
+  },
+  "overrides": {
+    "axios": "1.22.0",
+    "@casl/ability": "6.8.4",
+    "vite": "7.3.8",
+    "tar": "8.1.12",
+    "sha.js": "2.4.12",
+    "undici@8.13.0": "8.14.1",
+    "minimatch@>=7": "11.0.20"
   }
 }
